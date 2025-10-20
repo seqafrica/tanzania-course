@@ -5,10 +5,6 @@ Repository to hold notes, files and links for the Tanzania training
 Home: <https://github.com/seqafrica/tanzania-course>
 
 
-## Programme
-
- * [Tanzania training agenda](Tanzania_training_agenda_updated.pdf)
-
 ## Day 1: Sequencing & Bioinformatics
 
 Topics
