@@ -1,0 +1,5 @@
+DOCKER
+sudo apt install docker.io
+sudo adduser $USER docker
+exit
+

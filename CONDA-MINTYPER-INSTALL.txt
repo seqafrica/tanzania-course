@@ -1,0 +1,13 @@
+INSTALL MINTYPER
+
+conda create -n mintyper -c conda-forge -c bioconda ccphylo==0.8.2 kma==1.4.9 pandas pip
+conda activate mintyper
+pip install mintyper
+mintyper -h   # to see it is there
+
+RUN MINTYPER
+
+conda activate mintyper
+mintyper --nanopore *.fq --reference some.fasta --output somedir
+mintyper --illumina *.fq --reference some.fasta --output anotherdir
+

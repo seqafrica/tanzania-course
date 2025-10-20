@@ -1,0 +1,22 @@
+# RESFINDER DOCKER INSTALLATION
+
+# Retrieve the Docker image
+docker pull genomicepidemiology/resfinder
+
+# See resfinder options
+docker run -v $PWD:/app genomicepidemiology/resfinder --help
+
+  -ifa, --inputfasta INPUTFASTA
+  -ifq, --inputfastq INPUTFASTQ [INPUTFASTQ ...]
+  --nanopore            If nanopore data is used
+  -o, --outputPath OUTPUTPATH
+  -l, --min_cov MIN_COV     (0-1)
+  -t, --threshold MIN_IDENT (0-1)
+
+# Run resfinder (genes only)
+docker run -v $PWD:/app genomicepidemiology/resfinder -ifa ecoli.fna -o test1 --acquired
+
+# Run resfinder (mutations only, note: NEEDS THE SPECIES)
+docker run -v $PWD:/app genomicepidemiology/resfinder -ifa ecoli.fna -o test1 --point --species ecoli
+
+# You can combine the --acquired and --point options and it will do both
