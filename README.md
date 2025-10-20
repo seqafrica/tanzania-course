@@ -9,7 +9,14 @@ Home: <https://github.com/seqafrica/tanzania-course>
 
  * [Tanzania training agenda](Tanzania_training_agenda_updated.pdf)
 
-## Day 1
+## Day 1: Sequencing & Bioinformatics
+
+Topics
+
+ - WGS technologies
+ - Bioinformatics Basics: file formats & basic operations
+ - On-line tools & platforms: BLAST, CGE, PathogenWatch
+ - On-line platforms: Galaxy, EPI2ME, Dragen, Terra Bio
 
 Slides
 
@@ -27,7 +34,16 @@ Exercise links
  * [Mystery species (did we really find Asgard archaea?)](mystery/README.md)
  * [Bacterial Species identification](identify/README.md)
 
-## Day 2
+## Day 2: Quality Control & Assembly
+
+Topics
+
+ - QC concepts and typical issues: contamination & low quality reads
+ - Illumina QC tools
+ - Nanopore QC tools
+ - Assembly theory & long, short, hybrid assembly
+ - Online assembler: BV-BRC
+ - Assembly QC: QUAST, MultiQC, CheckM, BUSCO
 
 Slides
 
@@ -54,7 +70,15 @@ Data Files
  * [Illumina Sample Reads](https://zwets.it/course/assembly/Illumina_fastq)
  * [Nanopore Sample Reads](https://zwets.it/course/assembly/ONT_fastq)
 
-## Day 3
+## Day 3: AMR and other Typing
+
+Topics
+
+ - Classical lab-based typing and bioinformatic approaches
+ - Tool demos: KmerFinder, MLST, ResFinder, VirulenceFinder, PlasmidFinder, serotyping
+ - Hands-on: build your own "AnythingFinder"
+ - Hands-on: using ResFinder, RGI/CARD, PathogenWatch, VirulenceFinder PlasmidFinder, MEFinder
+ - hAMRronization initiative
 
 Slides
 
@@ -71,7 +95,15 @@ Exercise links
  * [AMR detection and typing with online tools](amr/README.md)
  * [Build your own anything-finder](mydbfinder/README.md)
 
-## Day 4
+## Day 4: Phylogeny
+
+Topics
+
+ - Fine-grained typing: MLST, cgMLST, wgMLST, SNP-based
+ - Kmer-based distances (alignment-free) vs allele-distance vs SNP-distance
+ - Phylogenies and how to read them
+ - Demo: Enterobase & Grapetree
+ - Tree-building tools: CSIPhylo, MinTyper, fasttree/iqtree2, BEAST
 
 Slides
 
