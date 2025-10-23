@@ -120,8 +120,3 @@ Phylogenetics Tutorials
  * [Timetree tutorials](https://treetime.readthedocs.io/en/latest/tutorials/timetree.html)
  * [IQ-TREE](http://www.iqtree.org/doc/Dating)
 
-#### Simulated Exercise
-
- * [Simulated Exercise Instructions](simex/simulated-exercise-instructions.pdf) and [metadata template](simex/Exercise_metadata_not_filled.xlsx)
- * Data is off-line; discussion of results is [here](https://zwets.it/course/slides/SeqAfrica_Bioinformatics_training_2025_DAY4_simex_results.pdf)
-
